@@ -1,0 +1,11 @@
+{
+  "gate": "python3 -m py_compile app_server.py muse_capture.py remote_garden/remote_garden_server.py && node --check app/app.js",
+  "deploy": "systemctl restart nad-garden",
+  "smoke": [
+    "systemctl is-active --quiet nad-garden",
+    "curl -fsS --max-time 10 http://127.0.0.1:9040/"
+  ],
+  "smokeTimeoutSec": 120,
+  "rollback": "auto",
+  "migrations": false
+}

@@ -48,3 +48,4 @@ captures/
 # Local / remote secrets and persisted mirror state
 .env
 remote_garden/data/
+.claude/releases/
